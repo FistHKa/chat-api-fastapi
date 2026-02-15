@@ -5,10 +5,10 @@
 Chat API is a REST backend service that implements a minimal messaging system.
 
 The service allows clients to:
-• create chats  
-• send messages  
-• retrieve recent chat history  
-• automatically remove related data on deletion
+- create chats  
+- send messages  
+- retrieve recent chat history  
+- automatically remove related data on deletion
 
 The project simulates a real production backend and demonstrates how a web service:
 - accepts HTTP requests
